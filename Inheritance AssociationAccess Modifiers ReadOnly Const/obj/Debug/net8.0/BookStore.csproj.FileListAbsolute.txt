@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\Inheritance AssociationAccess Modifiers ReadOnly Const\Inheritance AssociationAccess Modifiers ReadOnly Const\bin\Debug\net8.0\BookStore.exe
+C:\Users\User\Desktop\Inheritance AssociationAccess Modifiers ReadOnly Const\Inheritance AssociationAccess Modifiers ReadOnly Const\bin\Debug\net8.0\BookStore.deps.json
+C:\Users\User\Desktop\Inheritance AssociationAccess Modifiers ReadOnly Const\Inheritance AssociationAccess Modifiers ReadOnly Const\bin\Debug\net8.0\BookStore.runtimeconfig.json
+C:\Users\User\Desktop\Inheritance AssociationAccess Modifiers ReadOnly Const\Inheritance AssociationAccess Modifiers ReadOnly Const\bin\Debug\net8.0\BookStore.dll
+C:\Users\User\Desktop\Inheritance AssociationAccess Modifiers ReadOnly Const\Inheritance AssociationAccess Modifiers ReadOnly Const\bin\Debug\net8.0\BookStore.pdb
+C:\Users\User\Desktop\Inheritance AssociationAccess Modifiers ReadOnly Const\Inheritance AssociationAccess Modifiers ReadOnly Const\obj\Debug\net8.0\BookStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Inheritance AssociationAccess Modifiers ReadOnly Const\Inheritance AssociationAccess Modifiers ReadOnly Const\obj\Debug\net8.0\BookStore.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Inheritance AssociationAccess Modifiers ReadOnly Const\Inheritance AssociationAccess Modifiers ReadOnly Const\obj\Debug\net8.0\BookStore.AssemblyInfo.cs
+C:\Users\User\Desktop\Inheritance AssociationAccess Modifiers ReadOnly Const\Inheritance AssociationAccess Modifiers ReadOnly Const\obj\Debug\net8.0\BookStore.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Inheritance AssociationAccess Modifiers ReadOnly Const\Inheritance AssociationAccess Modifiers ReadOnly Const\obj\Debug\net8.0\BookStore.dll
+C:\Users\User\Desktop\Inheritance AssociationAccess Modifiers ReadOnly Const\Inheritance AssociationAccess Modifiers ReadOnly Const\obj\Debug\net8.0\refint\BookStore.dll
+C:\Users\User\Desktop\Inheritance AssociationAccess Modifiers ReadOnly Const\Inheritance AssociationAccess Modifiers ReadOnly Const\obj\Debug\net8.0\BookStore.pdb
+C:\Users\User\Desktop\Inheritance AssociationAccess Modifiers ReadOnly Const\Inheritance AssociationAccess Modifiers ReadOnly Const\obj\Debug\net8.0\BookStore.genruntimeconfig.cache
+C:\Users\User\Desktop\Inheritance AssociationAccess Modifiers ReadOnly Const\Inheritance AssociationAccess Modifiers ReadOnly Const\obj\Debug\net8.0\ref\BookStore.dll
